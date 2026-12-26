@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Mariem Kammoun</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+  <script src="../js/contact.js" defer></script>
+</head>
+<body id="top-page">
+  <header class="site-header">
+    <h1>Portfolio de Mariem Kammoun</h1>
+    <p class="slogan">Étudiante en 1<sup>ère</sup> année Génie Informatique – IIT</p>
+     <nav aria-label="Menu principal">
+      <button class="menu-toggle" type="button" aria-expanded="false">☰ Menu</button>
+      <ul id="menu">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Me contacter</h2>
+      <form id="contactForm" action="mailto:mariem.kammoun@iit.ens.tn" method="post" enctype="text/plain" novalidate>
+        <p>
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </p>
+        <p>
+          <label for="email">Votre e-mail</label>
+          <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
+        </p>
+        <p>
+          <label for="sujet">Sujet</label>
+          <select id="sujet" name="sujet">
+            <option>Question</option>
+            <option>Collaboration</option>
+            <option>Autre</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Votre message" required></textarea>
+        </p>
+        <p id="erreurs" class="erreur" role="alert"></p>
+        <div class="boutons">
+          <button type="submit">Envoyer</button>
+          <button type="reset" class="secondaire">Effacer</button>
+        </div>
+      </form>
+    </section>
+    <aside class="section-box">
+      <h2>Autres moyens</h2>
+      <p>E-mail : <a href="mailto:mariem.kammoun@iit.ens.tn">mariem.kammoun@iit.ens.tn</a></p>
+      <p>Adresse : Sfax, Tunisie</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="annee">2026</span> Mariem Kammoun – Projet Programmation Web – IIT</p>
+    <p><a href="#top-page">Haut de page ↑</a></p>
+  </footer>
+</body>
+</html>

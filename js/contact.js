@@ -5,7 +5,6 @@ document.addEventListener('DOMContentLoaded', function () {
   if (!form) { return; }
 
   form.addEventListener('submit', function (e) {
-    // On bloque toujours l'envoi classique du formulaire
     e.preventDefault();
 
     var messages = [];

@@ -1,6 +1,5 @@
 
-var reponses = [0, 1, 2, 0, 1, 2, 1, 0, 2, 1, 1, 0];
-
+var reponses = [0, 1, 2, 0, 1, 2, 1, 0, 2, 1, 1, 0]; // Le tableau des bonnes réponses
 document.addEventListener('DOMContentLoaded', function () {
   var form = document.getElementById('quizForm');
   var zone = document.getElementById('resultat');
@@ -11,7 +10,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var questions = form.querySelectorAll('fieldset.question');
     var score = 0;
     var sansReponse = 0;
-    var liste = document.createElement('ol');
+    var liste = document.createElement('ol'); // une liste vide pour la correction
 
     questions.forEach(function (fs, i) {
       var choix = fs.querySelector('input:checked');
@@ -42,7 +41,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     var titre = document.createElement('h3');
     titre.textContent = 'Correction';
-
+    // L'affichage
     zone.innerHTML = '';
     zone.appendChild(note);
     if (sansReponse > 0) {
